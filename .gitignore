@@ -114,8 +114,15 @@ dmypy.json
 .pyre/
 # Data folders (too large)
 data/
-log/
+rpi_data/
+rpi_data_raw/
+rpi_data_small/
+zips/
 
 # Python virtual environment
 .venv/
 venv/
+/.vscode
+
+# logs
+/log
